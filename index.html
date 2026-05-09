@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="稳链投资控股（海南）有限公司官网，Stable Chain Investment Holding，专注产业投资、企业控股、资源整合与长期价值管理。" />
+  <title>稳链投资控股｜Stable Chain Investment Holding</title>
+  <style>
+    :root {
+      --primary: #0f2f4a;
+      --primary-deep: #071827;
+      --accent: #c8a45d;
+      --accent-light: #f3dfaa;
+      --bg: #f7f8fa;
+      --text: #1f2933;
+      --muted: #64748b;
+      --white: #ffffff;
+      --line: rgba(15, 47, 74, 0.12);
+      --shadow: 0 20px 60px rgba(7, 24, 39, 0.12);
+      --radius: 20px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 260px;
+    }
+
+    .brand img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      border-radius: 10px;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 18px;
+      color: var(--primary-deep);
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      display: block;
+      margin-top: 3px;
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      color: #334155;
+      font-size: 14px;
+    }
+
+    .nav-links a {
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .nav-cta {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: var(--white) !important;
+      box-shadow: 0 10px 24px rgba(15, 47, 74, 0.18);
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 720px;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 78% 18%, rgba(200, 164, 93, 0.32), transparent 28%),
+        linear-gradient(135deg, rgba(7, 24, 39, 0.98), rgba(15, 47, 74, 0.94)),
+        url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80") center/cover;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.9), transparent 90%);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      padding: 128px 0 86px;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border: 1px solid rgba(243, 223, 170, 0.38);
+      border-radius: 999px;
+      color: var(--accent-light);
+      background: rgba(255, 255, 255, 0.06);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 16px var(--accent);
+    }
+
+    h1 {
+      margin-top: 28px;
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+      font-weight: 800;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--accent-light);
+      font-size: clamp(28px, 4vw, 46px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-top: 12px;
+    }
+
+    .hero-desc {
+      max-width: 660px;
+      margin-top: 28px;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 18px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 38px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 0 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--primary-deep);
+      box-shadow: 0 16px 34px rgba(200, 164, 93, 0.25);
+    }
+
+    .btn-secondary {
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .hero-card {
+      padding: 36px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(22px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-card img {
+      width: 118px;
+      height: 118px;
+      object-fit: contain;
+      margin-bottom: 26px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 12px;
+    }
+
+    .hero-card h2 {
+      font-size: 26px;
+      line-height: 1.35;
+      margin-bottom: 14px;
+    }
+
+    .hero-card p {
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 15px;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .metric {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 26px;
+      color: var(--accent-light);
+    }
+
+    .metric span {
+      display: block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.64);
+    }
+
+    section {
+      padding: 96px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+      margin-bottom: 44px;
+    }
+
+    .label {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      max-width: 720px;
+      font-size: clamp(30px, 4vw, 46px);
+      line-height: 1.18;
+      color: var(--primary-deep);
+      letter-spacing: -0.03em;
+    }
+
+    .section-desc {
+      max-width: 440px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+    }
+
+    .about-main,
+    .about-side,
+    .card {
+      border: 1px solid var(--line);
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: 0 10px 30px rgba(15, 47, 74, 0.05);
+    }
+
+    .about-main {
+      padding: 42px;
+    }
+
+    .about-main p {
+      color: #475569;
+      font-size: 17px;
+      margin-bottom: 18px;
+    }
+
+    .about-side {
+      overflow: hidden;
+    }
+
+    .about-image {
+      min-height: 250px;
+      background:
+        linear-gradient(135deg, rgba(15,47,74,0.25), rgba(200,164,93,0.18)),
+        url("https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80") center/cover;
+    }
+
+    .about-info {
+      padding: 32px;
+    }
+
+    .about-info h3 {
+      color: var(--primary-deep);
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .about-info p {
+      color: var(--muted);
+    }
+
+    .business {
+      background: var(--white);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      position: relative;
+      min-height: 280px;
+      padding: 32px 28px;
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border 0.25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow);
+      border-color: rgba(200,164,93,0.45);
+    }
+
+    .service-card::after {
+      content: "";
+      position: absolute;
+      right: -50px;
+      bottom: -50px;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      background: rgba(200, 164, 93, 0.12);
+    }
+
+    .service-num {
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 800;
+      letter-spacing: 0.12em;
+    }
+
+    .service-card h3 {
+      margin: 22px 0 14px;
+      font-size: 22px;
+      color: var(--primary-deep);
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .philosophy {
+      background:
+        linear-gradient(135deg, rgba(7, 24, 39, 0.96), rgba(15, 47, 74, 0.94)),
+        url("https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1800&q=80") center/cover;
+      color: var(--white);
+    }
+
+    .philosophy .section-title {
+      color: var(--white);
+    }
+
+    .philosophy .section-desc {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .value-card {
+      padding: 34px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,0.13);
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(12px);
+    }
+
+    .value-card h3 {
+      color: var(--accent-light);
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .value-card p {
+      color: rgba(255,255,255,0.72);
+      font-size: 15px;
+    }
+
+    .advantages-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .advantage-card {
+      padding: 34px;
+    }
+
+    .advantage-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: rgba(200, 164, 93, 0.14);
+      color: var(--accent);
+      font-weight: 900;
+      font-size: 20px;
+      margin-bottom: 22px;
+    }
+
+    .advantage-card h3 {
+      color: var(--primary-deep);
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .advantage-card p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .contact {
+      padding-top: 30px;
+    }
+
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .contact-panel {
+      padding: 42px;
+      border-radius: 28px;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 88% 12%, rgba(200,164,93,0.28), transparent 30%),
+        linear-gradient(135deg, var(--primary-deep), var(--primary));
+      box-shadow: var(--shadow);
+    }
+
+    .contact-panel h2 {
+      font-size: 34px;
+      line-height: 1.22;
+      margin-bottom: 18px;
+    }
+
+    .contact-panel p {
+      color: rgba(255,255,255,0.72);
+    }
+
+    .contact-list {
+      margin-top: 34px;
+      display: grid;
+      gap: 18px;
+    }
+
+    .contact-item {
+      padding: 18px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 13px;
+      color: var(--accent-light);
+      margin-bottom: 4px;
+    }
+
+    .contact-item strong,
+    .contact-item a {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .map-card {
+      min-height: 500px;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--white);
+      box-shadow: 0 10px 30px rgba(15, 47, 74, 0.05);
+    }
+
+    .map-placeholder {
+      height: 100%;
+      min-height: 500px;
+      display: grid;
+      place-items: center;
+      padding: 40px;
+      text-align: center;
+      background:
+        linear-gradient(rgba(255,255,255,0.82), rgba(255,255,255,0.88)),
+        url("https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1200&q=80") center/cover;
+    }
+
+    .map-placeholder h3 {
+      color: var(--primary-deep);
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .map-placeholder p {
+      max-width: 520px;
+      color: var(--muted);
+    }
+
+    .footer {
+      padding: 38px 0;
+      background: var(--primary-deep);
+      color: rgba(255,255,255,0.68);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      font-size: 14px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .footer-brand img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+      border-radius: 8px;
+      background: rgba(255,255,255,0.92);
+      padding: 4px;
+    }
+
+    @media (max-width: 980px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero-inner,
+      .about-grid,
+      .contact-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .service-grid,
+      .value-grid,
+      .advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        width: min(100% - 28px, 1180px);
+      }
+
+      .nav {
+        height: 68px;
+      }
+
+      .brand {
+        min-width: auto;
+      }
+
+      .brand-text span {
+        display: none;
+      }
+
+      .hero-inner {
+        padding: 86px 0 60px;
+        gap: 36px;
+      }
+
+      .hero-card,
+      .about-main,
+      .contact-panel {
+        padding: 28px;
+      }
+
+      section {
+        padding: 68px 0;
+      }
+
+      .section-head {
+        display: block;
+      }
+
+      .section-desc {
+        margin-top: 18px;
+      }
+
+      .service-grid,
+      .value-grid,
+      .advantages-grid,
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        display: grid;
+        gap: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="稳链投资控股首页">
+        <img src="https://imagehub.tianzeqi.dev/file/favicon/1778228539900_%E7%A8%B3%E9%93%BE%E6%8A%95%E8%B5%84%E6%8E%A7%E8%82%A11.png" alt="稳链投资控股LOGO" />
+        <div class="brand-text">
+          <strong>稳链投资控股</strong>
+          <span>Stable Chain Investment Holding</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about">公司简介</a>
+        <a href="#business">业务布局</a>
+        <a href="#philosophy">投资理念</a>
+        <a href="#advantages">核心能力</a>
+        <a href="#contact" class="nav-cta">联系我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow">Industrial Capital · Long-term Value</div>
+          <h1>
+            稳健链接产业价值
+            <span>构建长期资本平台</span>
+          </h1>
+          <p class="hero-desc">
+            稳链投资控股（海南）有限公司立足海南自贸港，围绕产业投资、企业控股、资源整合与价值管理，致力于成为具有长期主义、合规治理与产业协同能力的投资控股平台。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#about">了解公司</a>
+            <a class="btn btn-secondary" href="#contact">商务联系</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="公司品牌信息">
+          <img src="https://imagehub.tianzeqi.dev/file/favicon/1778228539900_%E7%A8%B3%E9%93%BE%E6%8A%95%E8%B5%84%E6%8E%A7%E8%82%A11.png" alt="稳链投资控股LOGO" />
+          <h2>Stable Chain Investment Holding</h2>
+          <p>
+            以“稳”为经营底色，以“链”为产业路径，通过资本、资源、管理与战略协同，推动企业价值沉淀与持续成长。
+          </p>
+          <div class="metrics">
+            <div class="metric">
+              <strong>稳</strong>
+              <span>稳健治理</span>
+            </div>
+            <div class="metric">
+              <strong>链</strong>
+              <span>产业链接</span>
+            </div>
+            <div class="metric">
+              <strong>长</strong>
+              <span>长期价值</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="label">About Us</div>
+            <h2 class="section-title">以海南自贸港为战略支点，打造稳健型投资控股平台。</h2>
+          </div>
+          <p class="section-desc">
+            公司聚焦产业趋势、企业成长与组织治理，通过专业化运营提升资产质量与企业长期竞争力。
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-main">
+            <p>
+              稳链投资控股（海南）有限公司，简称“稳链投资控股”，英文名称为 Stable Chain Investment Holding。公司以产业资本视角进行资源配置，关注具备成长潜力、协同价值与长期经营基础的产业方向。
+            </p>
+            <p>
+              公司坚持审慎决策、规范运作、长期陪伴的经营原则，重视股权结构、业务模式、现金流质量与管理体系建设，致力于在企业发展不同阶段提供资本支持、战略协同和治理赋能。
+            </p>
+            <p>
+              依托海南自贸港政策环境与开放型经济优势，稳链投资控股将持续完善投资控股、产业协同、企业管理和资源整合能力，构建可持续、可复制、可扩展的控股平台体系。
+            </p>
+          </div>
+
+          <div class="about-side">
+            <div class="about-image" role="img" aria-label="现代商务办公环境"></div>
+            <div class="about-info">
+              <h3>企业定位</h3>
+              <p>
+                面向未来产业与实体经营需求，打造集投资管理、控股运营、战略协同、资源链接于一体的综合型资本平台。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="business" class="business">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="label">Business Scope</div>
+            <h2 class="section-title">围绕产业价值链，构建多维度业务能力。</h2>
+          </div>
+          <p class="section-desc">
+            公司不追求短期机会堆叠，而是强调战略匹配、风险控制、组织建设和长期回报。
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-num">01</div>
+            <h3>产业投资</h3>
+            <p>关注具备市场空间、经营韧性与产业协同潜力的方向，进行审慎评估与长期布局。</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">02</div>
+            <h3>企业控股</h3>
+            <p>通过股权架构、治理机制和管理协同，提升企业经营质量与组织效率。</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">03</div>
+            <h3>资源整合</h3>
+            <p>链接产业、渠道、管理、技术和资本资源，帮助企业提升综合竞争力。</p>
+          </article>
+          <article class="service-card">
+            <div class="service-num">04</div>
+            <h3>价值管理</h3>
+            <p>围绕资产配置、风险控制、战略规划与经营复盘，推动企业可持续成长。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="philosophy" class="philosophy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="label">Investment Philosophy</div>
+            <h2 class="section-title">稳中求进，链通未来。</h2>
+          </div>
+          <p class="section-desc">
+            稳链投资控股坚持以长期主义为核心，重视风险边界、产业逻辑与经营基本面。
+          </p>
+        </div>
+
+        <div class="value-grid">
+          <article class="value-card">
+            <h3>长期主义</h3>
+            <p>以企业真实价值和持续经营能力为判断基础，避免短期波动干扰战略决策。</p>
+          </article>
+          <article class="value-card">
+            <h3>合规治理</h3>
+            <p>重视股权清晰、财务规范、流程透明和风险可控，构建稳健发展底盘。</p>
+          </article>
+          <article class="value-card">
+            <h3>产业协同</h3>
+            <p>通过资源链接与组织赋能，增强被投及控股企业之间的业务协同和生态连接。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="advantages" class="advantages">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="label">Core Capabilities</div>
+            <h2 class="section-title">用体系化能力，支撑企业稳健成长。</h2>
+          </div>
+          <p class="section-desc">
+            公司以战略、资本、管理和资源为核心抓手，形成面向长期经营的综合能力矩阵。
+          </p>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="card advantage-card">
+            <div class="advantage-icon">策</div>
+            <h3>战略规划能力</h3>
+            <p>从行业趋势、商业模型、竞争格局和企业阶段出发，协助明确发展路径与战略重点。</p>
+          </article>
+          <article class="card advantage-card">
+            <div class="advantage-icon">资</div>
+            <h3>资本配置能力</h3>
+            <p>围绕资金效率、风险收益和资产结构，提升资本使用质量和资源配置效率。</p>
+          </article>
+          <article class="card advantage-card">
+            <div class="advantage-icon">治</div>
+            <h3>治理协同能力</h3>
+            <p>通过规范治理、流程建设和组织协作，推动企业形成更健康的管理体系。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container contact-wrap">
+        <div class="contact-panel">
+          <div class="label">Contact Us</div>
+          <h2>期待与长期价值同行者建立连接。</h2>
+          <p>
+            如需商务沟通、产业合作或企业发展交流，欢迎通过以下方式联系稳链投资控股。
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span>联系电话</span>
+              <a href="tel:18347348633">18347348633</a>
+            </div>
+            <div class="contact-item">
+              <span>电子邮箱</span>
+              <a href="mailto:support@stablechain.group">support@stablechain.group</a>
+            </div>
+            <div class="contact-item">
+              <span>公司地址</span>
+              <strong>海南省海口市龙华区金贸街道国贸大道1号景瑞大厦A座20层西区A043</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-placeholder">
+            <div>
+              <h3>稳链投资控股（海南）有限公司</h3>
+              <p>
+                立足海南自贸港开放窗口，面向产业升级与企业成长需求，持续构建专业、稳健、可持续的投资控股平台。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="https://imagehub.tianzeqi.dev/file/favicon/1778228539900_%E7%A8%B3%E9%93%BE%E6%8A%95%E8%B5%84%E6%8E%A7%E8%82%A11.png" alt="稳链投资控股LOGO" />
+        <span>稳链投资控股</span>
+      </div>
+      <div>© 2026 稳链投资控股（海南）有限公司. All Rights Reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
